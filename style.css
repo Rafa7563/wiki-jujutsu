@@ -1,0 +1,414 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+.header-principal {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-principal h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.subtitulo {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #333;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #667eea;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: white;
+    padding: 60px 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Grid de Personagens */
+.personagens-section,
+.tecnicas-section {
+    margin-bottom: 50px;
+}
+
+.personagens-section h2,
+.tecnicas-section h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 15px;
+}
+
+.grid-personagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.card-personagem {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    display: block;
+}
+
+.card-personagem:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-imagem {
+    width: 100%;
+    height: 250px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.card-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-conteudo {
+    padding: 20px;
+}
+
+.card-conteudo h3 {
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.card-conteudo p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.btn-saiba-mais {
+    display: inline-block;
+    background-color: #667eea;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn-saiba-mais:hover {
+    background-color: #764ba2;
+}
+
+/* Grid de Técnicas */
+.grid-tecnicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-tecnica {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid #667eea;
+}
+
+.card-tecnica h3 {
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.card-tecnica p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* Video Container */
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.video-container video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    max-height: 600px;
+}
+
+/* Página de Personagem */
+.personagem-page {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.intro-personagem {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 30px;
+}
+
+.intro-personagem h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.quote {
+    font-style: italic;
+    color: #667eea;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.img-grande {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.galeria-personagem {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.galeria-imagens {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.img-galeria {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.img-galeria:hover {
+    transform: scale(1.05);
+}
+
+.conteudo-personagem section {
+    margin-bottom: 40px;
+}
+
+.conteudo-personagem h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 10px;
+}
+
+.conteudo-personagem h3 {
+    color: #667eea;
+    font-size: 1.3rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.conteudo-personagem p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.conteudo-personagem ul {
+    list-style-position: inside;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.conteudo-personagem li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.tecnica-card {
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border-left: 4px solid #667eea;
+}
+
+.tecnica-card h3 {
+    color: #667eea;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.tecnica-card h4 {
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.caracteristicas {
+    background: #f0f4ff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.caracteristicas ul {
+    list-style: none;
+    columns: 2;
+    column-gap: 40px;
+}
+
+.caracteristicas li {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Seção Sobre */
+.sobre-section {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.sobre-section h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.sobre-section p {
+    margin-bottom: 15px;
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .header-principal h1 {
+        font-size: 1.8rem;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        padding: 10px 15px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .personagem-page {
+        padding: 20px;
+    }
+
+    .caracteristicas ul {
+        columns: 1;
+    }
+
+    .grid-personagens {
+        grid-template-columns: 1fr;
+    }
+}
